@@ -1,0 +1,43 @@
+# depslib dependency file v1.0
+1792516201 source:c:\users\100321\desktop\herencia20\src\animal.cpp
+	"Animal.h"
+
+1792516285 c:\users\100321\desktop\herencia20\include\animal.h
+	<iostream>
+
+1792515045 source:c:\users\100321\desktop\herencia20\src\caballo.cpp
+	"Caballo.h"
+	<iostream>
+
+1792515045 c:\users\100321\desktop\herencia20\include\caballo.h
+	"Animal.h"
+
+1792515045 source:c:\users\100321\desktop\herencia20\src\felino.cpp
+	"Felino.h"
+	<iostream>
+
+1792515045 c:\users\100321\desktop\herencia20\include\felino.h
+	"Animal.h"
+
+1792515045 source:c:\users\100321\desktop\herencia20\src\gato.cpp
+	"Gato.h"
+
+1792515045 c:\users\100321\desktop\herencia20\include\gato.h
+	"Felino.h"
+
+1792515045 source:c:\users\100321\desktop\herencia20\src\osoperezoso.cpp
+	"OsoPerezoso.h"
+
+1792515045 c:\users\100321\desktop\herencia20\include\osoperezoso.h
+	"Animal.h"
+
+1792515045 source:c:\users\100321\desktop\herencia20\src\perro.cpp
+	"Perro.h"
+
+1792515045 c:\users\100321\desktop\herencia20\include\perro.h
+	"Animal.h"
+
+1792516088 source:c:\users\100321\desktop\herencia20\main.cpp
+	<iostream>
+	"Animal.h"
+

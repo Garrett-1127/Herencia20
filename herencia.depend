@@ -1,0 +1,23 @@
+# depslib dependency file v1.0
+1791911893 source:c:\users\100321\desktop\herencia\figura.cpp
+	"Figura.h"
+
+1791911835 c:\users\100321\desktop\herencia\figura.h
+	<iostream>
+
+1791912731 source:c:\users\100321\desktop\herencia\main.cpp
+	<iostream>
+	"Figura.h"
+
+1791913987 c:\users\100321\desktop\herencia\include\figura.h
+	<iostream>
+
+1791913376 source:c:\users\100321\desktop\herencia\src\triangulo.cpp
+	"Triangulo.h"
+
+1791913407 c:\users\100321\desktop\herencia\include\triangulo.h
+	"Figura.h"
+
+1791913959 source:c:\users\100321\desktop\herencia\src\figura.cpp
+	"Figura.h"
+

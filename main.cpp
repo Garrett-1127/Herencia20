@@ -1,5 +1,6 @@
 #include <iostream>
 #include "Animal.h"
+#include "Perro.h"
 using namespace std;
 
 int main()
@@ -11,6 +12,12 @@ int main()
     //llamar método get
     obi->masVida(3);
     cout<<"Vida actual ="<<obi->getVida();
+
+    //creacion de perro
+    Perro miPerro;
+
+    miPerro.comer(2);
+    miperro.ladrar();
 
 
     delete obi;

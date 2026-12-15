@@ -17,7 +17,7 @@ int main()
     Perro miPerro;
 
     miPerro.comer(2);
-    miperro.ladrar();
+    miPerro.ladrar ();
 
 
     delete obi;
